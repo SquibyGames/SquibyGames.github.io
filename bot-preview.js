@@ -78,23 +78,20 @@
   }
   function move(direction) {
     if (animating) { schedule(); return; }
-    const outgoing = cards[current];
+    const start = current;
     current = (current + direction + cards.length) % cards.length;
-    const incoming = cards[current];
-    const middle = cards[(current + 1) % cards.length];
-    const back = cards[(current + 2) % cards.length];
     if (!reducedMotion.matches) {
       animating = true;
-      outgoing.classList.add('is-leaving');
-      incoming.classList.add('is-entering');
-      middle.classList.add('is-advancing');
-      back.classList.add('is-appearing');
+      // Previous retraces the forward animation from the destination stack.
+      const base = direction < 0 ? current : start;
+      const roles = ['is-leaving', 'is-entering', 'is-advancing', 'is-appearing'];
+      const stack = roles.map((_, offset) => cards[(base + offset) % cards.length]);
+      deck.classList.toggle('is-reversing', direction < 0);
+      stack.forEach((card, i) => card.classList.add(roles[i]));
       clearTimeout(animationTimer);
       animationTimer = setTimeout(() => {
-        outgoing.classList.remove('is-leaving');
-        incoming.classList.remove('is-entering');
-        middle.classList.remove('is-advancing');
-        back.classList.remove('is-appearing');
+        stack.forEach((card, i) => card.classList.remove(roles[i]));
+        deck.classList.remove('is-reversing');
         animating = false;
       }, 1000);
     }

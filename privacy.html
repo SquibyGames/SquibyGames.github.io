@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for squiby, the Squiby Games Discord bot and web dashboard. Details on data collection, retention, third-party services, and user rights.">
+  <meta name="description" content="Privacy Policy for SquibyBot, the Squiby Games Discord bot and web dashboard. Details on data collection, retention, third-party services, and user rights.">
   <meta name="theme-color" content="#07152b">
   <link rel="icon" type="image/png" href="assets/squiby-keycap-transparent.png">
-  <title>Privacy Policy · squiby Discord Bot</title>
-  <link rel="stylesheet" href="styles.css?v=legal-update-2">
+  <title>Privacy Policy · SquibyBot</title>
+  <link rel="stylesheet" href="styles.css?v=legal-update-3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -17,18 +17,18 @@
   </header>
   <main id="main" class="wrap legal-page">
     <p class="eyebrow">Squiby Games Discord bot</p>
-    <h1>Privacy Policy</h1>
+    <h1 id="policy-heading">Privacy Policy</h1>
     <article class="card legal-body" aria-labelledby="policy-heading">
-      <p class="legal-meta">Effective Date: October 28, 2026 &middot; Last Updated: December 14, 2026</p>
+      <p class="legal-meta">Effective Date: October 28, 2026 &middot; Last Updated: December 15, 2026</p>
       
-      <p>This Privacy Policy explains how <strong>squiby</strong> ("the Bot", "we", "us", or "our"), operated by <strong>Squiby Games</strong> (accessible via <a class="text-link" href="./">squibygames.com</a> and <a class="text-link" href="https://dashboard.squibygames.com">dashboard.squibygames.com</a>), collects, uses, stores, and protects information when you interact with our Discord application, slash commands, and web management dashboard.</p>
+      <p>Welcome to <strong>SquibyBot</strong>! This Privacy Policy explains how SquibyBot ("the Bot", "we", "us", or "our"), operated by <strong>Squiby Games</strong> (accessible via <a class="text-link" href="./">squibygames.com</a> and <a class="text-link" href="https://dashboard.squibygames.com">dashboard.squibygames.com</a>), collects, uses, stores, and protects information when you interact with our Discord application, slash commands, and web management dashboard.</p>
       
       <div class="legal-callout">
         <strong>Our Commitment to Your Privacy:</strong> We strictly adhere to the <a class="text-link" href="https://discord.com/developers/docs/policies-and-agreements/developer-policy" target="_blank" rel="noopener noreferrer">Discord Developer Policy</a>. We collect only the minimum data required to deliver the Bot's features, and <strong>we never sell or rent user data to third-party advertisers, data brokers, or marketing networks.</strong>
       </div>
 
       <h2 id="data-collected">1. Information and Data We Collect</h2>
-      <p>squiby collects and processes only the data strictly necessary to provide its gaming stat cards, public Steam profile lookups, moderation tools, leveling progression, birthdays, and web dashboard management.</p>
+      <p>SquibyBot collects and processes only the data strictly necessary to provide its gaming stat cards, public Steam profile lookups, moderation tools, leveling progression, birthdays, and web dashboard management.</p>
 
       <h3>A. Discord Identifiers &amp; Technical Metadata</h3>
       <p>When the Bot operates in a Discord server ("Guild") or when members invoke commands, the Bot receives standard identifiers from Discord:</p>
@@ -36,7 +36,7 @@
         <li><strong>User IDs:</strong> Unique numeric snowflakes assigned by Discord to track leveling XP, warnings, birthdays, and linked game accounts.</li>
         <li><strong>Server (Guild) IDs:</strong> Unique numeric snowflakes identifying Discord servers to maintain guild-specific configurations, permissions, and settings.</li>
         <li><strong>Channel and Role IDs:</strong> Identifiers designating announcement channels, log channels, role menus, and level-up reward roles.</li>
-        <li><strong>Message IDs &amp; Timestamps:</strong> Processed ephemerally for command interactions, moderation logs, and reaction polls.</li>
+        <li><strong>Message IDs &amp; Timestamps:</strong> Used for commands, moderation logs, and polls. Features such as role menus and Community Watch also save message IDs to manage existing posts.</li>
       </ul>
 
       <h3>B. User-Provided Information</h3>
@@ -49,7 +49,7 @@
       </ul>
 
       <h3>C. Server Configuration &amp; Administrative Data</h3>
-      <p>When server owners or members they authorize customize squiby, we store:</p>
+      <p>When server owners or members they authorize customize SquibyBot, we store:</p>
       <ul>
         <li><strong>Custom Message Templates:</strong> Saved text, embed styling, and template placeholders for welcome messages, level-up alerts, Twitch announcements, and moderation warnings.</li>
         <li><strong>Moderation Preferences:</strong> Configured bad-word filter lists, honeypot channel designations, and moderation log routing channels.</li>
@@ -60,9 +60,9 @@
       <h3>D. Aggregated Activity Insights &amp; Operational Accounting</h3>
       <p>To provide server managers with server overview statistics and monitor API rate limits:</p>
       <ul>
-        <li><strong>Daily Aggregated Counters:</strong> High-level numerical counts of daily messages, reactions, and active members per server stored in <code>overview.sqlite3</code>.</li>
+        <li><strong>Daily Aggregated Counters:</strong> SquibyBot stores daily counts in <code>overview.sqlite3</code>. These include server totals, message counts linked to member and channel IDs, reaction additions by channel ID, and announcements by type.</li>
         <li><strong>API Rate-Limit Safeguards:</strong> Cryptographic hashes of bot API keys and rolling 24-hour request counters stored in <code>steam_usage.sqlite3</code> to ensure strict compliance with Steam Web API quotas. No personal user data is stored in these rate accounting logs.</li>
-        <li><strong>No Content Archiving:</strong> <strong>squiby does not log, store, or archive the text content of user chat messages in our analytics database.</strong></li>
+        <li><strong>No Content Archiving:</strong> <strong>SquibyBot does not log, store, or archive the text content of user chat messages in our analytics database.</strong></li>
       </ul>
 
       <h3>E. What We Do NOT Collect</h3>
@@ -75,7 +75,7 @@
       </ul>
 
       <h2 id="data-usage">2. How We Use Collected Data</h2>
-      <p>We use collected data solely for operating, maintaining, and improving squiby:</p>
+      <p>We use collected data solely for operating, maintaining, and improving SquibyBot:</p>
       <ul>
         <li><strong>Gaming Stats &amp; Build Cards:</strong> Looking up public stats and character builds for supported games when members request them. Marvel Rivals stats are currently unavailable.</li>
         <li><strong>Steam Profiles, Libraries &amp; Achievements:</strong> Displaying public Steam player summaries, total games owned, lifetime and recent playtime (via <code>/steam games</code>), and per-game achievements and statistics (via <code>/steam stats</code>).</li>
@@ -88,7 +88,7 @@
 
       <h2 id="data-retention">3. Data Storage, Security, and Retention</h2>
       <h3>A. Storage Architecture</h3>
-      <p>All data is maintained on secure, access-controlled virtual machine servers. Data is stored in structured configuration files (<code>config.json</code>), local SQLite databases (<code>overview.sqlite3</code> and <code>steam_usage.sqlite3</code>) operating in Write-Ahead Logging (WAL) mode for analytics and API rate safeguards, and rolling health logs (<code>status_history.json</code>).</p>
+      <p>Server settings are stored in <code>config.json</code>. SquibyBot uses SQLite databases for Server Insights (<code>overview.sqlite3</code>), XP and levels (<code>leveling.sqlite3</code>), update subscriptions and deliveries (<code>bot_updates.sqlite3</code>), and Steam API usage (<code>steam_usage.sqlite3</code>). Public connection checks are recorded in <code>status_history.json</code>.</p>
 
       <h3>B. Retention Periods</h3>
       <ul>
@@ -97,8 +97,11 @@
         <li><strong>Server Data After Removal:</strong> When Discord reports that the bot was removed from a server, it deletes that server's active settings, member levels, warnings, birthdays, linked game profiles, dashboard grants, saved ticket and role-menu records, activity counters, update subscriptions and server delivery records, and Twitch broadcaster credentials and reward mappings. Incomplete deletion is retried automatically, including after a restart. Re-adding the bot after a recorded removal starts with fresh settings.</li>
         <li><strong>Offline Removals:</strong> On connection, the bot checks its stored server IDs against a complete server list from Discord. Data for servers it has left is deleted; temporary server unavailability or a failed membership lookup does not trigger deletion. A removal followed by re-adding the bot entirely while it was offline cannot be inferred from the current server list.</li>
         <li><strong>Moderation Records:</strong> Warnings remain stored per server until cleared by server staff, reset, or deleted with the server's active data after removal. Messages already posted in Discord remain under that server's control.</li>
+        <li><strong>Community Watch Reviews:</strong> When the server owner selects review mode, reported message text, embeds, and attachments are copied to the selected private Discord review channel before the original is removed. The bot stores the source and review message/channel IDs, author ID, review state, and reviewer/republished message IDs in server configuration so decisions survive restarts. This metadata is removed with the server's active configuration when the bot leaves. Review copies remain in Discord until server staff delete them. Republished copies identify the original author and approving reviewer.</li>
+        <li><strong>Community Watch Report Controls:</strong> Server configuration also stores excluded channel IDs and blacklisted reporter IDs. Review records include IDs of the eligible members whose reports reached the threshold; only authorized reviewers can retrieve the full list from the private review controls. Reporter identities are not included in republished messages. These records are removed with the server's active configuration when the bot leaves; Discord review copies remain under server staff's control.</li>
         <li><strong>Deletion Scope:</strong> Automatic server cleanup affects the bot's active data stores. It does not rewrite existing backup archives or diagnostic logs, delete Discord channels/messages/roles, or delete rewards hosted on Twitch. Server owners should disable any remaining Twitch rewards in Twitch. Account-wide dashboard sessions and legacy user account links are separate from server settings and may also be associated with other servers.</li>
-        <li><strong>Activity Insights:</strong> Aggregated daily activity counts are preserved on a rolling basis (up to 90 days) to display historical server trends.</li>
+        <li><strong>Server Insights:</strong> Daily activity counts, including message counts by member and channel and reaction counts by channel, are retained while SquibyBot remains in the server to provide historical trends and year-over-year comparisons. These records are deleted when the bot detects its removal from the server. Message content is not stored for analytics.</li>
+        <li><strong>Public Bot Status:</strong> The status page shows the last 90 days of connection checks. This history tracks bot availability and is separate from server activity.</li>
         <li><strong>Ephemeral &amp; Cached Data:</strong> Command interactions and temporary API cache records expire automatically (60 seconds for Steam profile and player summaries, 300 seconds for libraries and game stats, and Enka showcase responses based on upstream TTL).</li>
       </ul>
 
@@ -110,7 +113,7 @@
       <p><strong>We do not sell, rent, trade, lease, or monetize your personal data to third parties, advertising networks, or data brokers under any circumstances.</strong></p>
 
       <h3>B. Third-Party Service Providers</h3>
-      <p>To fulfill specific features requested by users and administrators, squiby queries public data endpoints and official APIs:</p>
+      <p>To fulfill specific features requested by users and administrators, SquibyBot queries public data endpoints and official APIs:</p>
       <ul>
         <li><strong>Discord API (Discord Inc.):</strong> Primary platform infrastructure for bot interactions, slash commands, gateway events, and OAuth2 authentication.</li>
         <li><strong>Valve Corporation / Steam Web API (<code>api.steampowered.com</code>):</strong> Queries public Steam player profiles, owned games libraries, playtime records, achievements, and game statistics based on user-provided Steam IDs.</li>
@@ -130,7 +133,7 @@
       <p>In accordance with Discord Developer Policies and international privacy regulations (such as GDPR and CCPA), you retain full rights over your data, including the right to access, rectify, or permanently delete your stored information.</p>
 
       <h3>A. Self-Service Deletion Commands</h3>
-      <p>You can instantly delete your personal linked data directly inside Discord at any time using our built-in slash commands:</p>
+      <p>Use these commands in the server where you saved your data. If a command is unavailable, see Section 5.C for manual deletion requests.</p>
       <ul>
         <li><code>/rivals unlink</code> &mdash; Removes your linked Marvel Rivals username. If the command is unavailable, use the manual deletion options below.</li>
         <li><code>/steam unlink</code> &mdash; Permanently unlinks and removes your saved Steam profile reference from the server.</li>
@@ -150,24 +153,25 @@
       <p>To request a comprehensive deletion of all records associated with your Discord User ID or Discord Server ID across our databases (including birthday records if a server owner is unavailable), submit an erasure request to:</p>
       <ul>
         <li><strong>Email:</strong> <a class="text-link" href="mailto:support@squibygames.com">support@squibygames.com</a></li>
-        <li><strong>Bot support:</strong> <a class="text-link" href="contact.html#bot-support">Contact Squiby support</a></li>
+        <li><strong>Bot support:</strong> <a class="text-link" href="contact.html#bot-support">Contact SquibyBot support</a></li>
       </ul>
       <p>We verify and process all manual deletion requests within <strong>30 days</strong>.</p>
 
       <h2 id="children">6. Children's Privacy</h2>
-      <p>squiby is intended for general audiences and strictly complies with Discord's minimum age requirements. In accordance with COPPA and global data protection laws, the Bot is not directed to children under 13 years of age (or the minimum age of digital consent in your jurisdiction, such as 16 in certain European countries). We do not knowingly collect personal information from children under these ages. If we learn that personal data of a minor has been collected without verifiable parental consent, we will promptly delete that data.</p>
+      <p>SquibyBot is intended for general audiences and strictly complies with Discord's minimum age requirements. In accordance with COPPA and global data protection laws, the Bot is not directed to children under 13 years of age (or the minimum age of digital consent in your jurisdiction, such as 16 in certain European countries). We do not knowingly collect personal information from children under these ages. If we learn that personal data of a minor has been collected without verifiable parental consent, we will promptly delete that data.</p>
 
       <h2 id="policy-changes">7. Changes to This Privacy Policy</h2>
-      <p>We may update this Privacy Policy periodically to reflect enhancements to squiby, technological updates, or legal compliance needs. When changes are made, the "Last Updated" date at the top of this page will be revised. Continued use of squiby after updates take effect constitutes your agreement to the modified policy.</p>
+      <p>We may update this Privacy Policy periodically to reflect enhancements to SquibyBot, technological updates, or legal compliance needs. When changes are made, the "Last Updated" date at the top of this page will be revised. Continued use of SquibyBot after updates take effect constitutes your agreement to the modified policy.</p>
 
       <h2 id="contact">8. Contact Us</h2>
-      <p>If you have any questions, feedback, or privacy-related requests regarding squiby or this policy, please reach out to us:</p>
+      <p>If you have any questions, feedback, or privacy-related requests regarding SquibyBot or this policy, please reach out to us:</p>
       <ul>
         <li><strong>Developer &amp; Publisher:</strong> Squiby Games</li>
         <li><strong>Website:</strong> <a class="text-link" href="./">https://squibygames.com</a></li>
         <li><strong>Dashboard:</strong> <a class="text-link" href="https://dashboard.squibygames.com">https://dashboard.squibygames.com</a></li>
         <li><strong>Contact Page:</strong> <a class="text-link" href="contact.html">https://squibygames.com/contact.html</a></li>
         <li><strong>Email:</strong> <a class="text-link" href="mailto:support@squibygames.com">support@squibygames.com</a></li>
+        <li><strong>Discord Support Server:</strong> <a class="text-link" href="https://discord.gg/DSYFw5D2fN" target="_blank" rel="noopener noreferrer">Squiby Games Discord</a></li>
       </ul>
     </article>
     <div class="actions">

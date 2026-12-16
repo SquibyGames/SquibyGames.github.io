@@ -6,19 +6,19 @@
   <meta name="description" content="Explore the Squiby Games Discord bot: Steam profiles, Genshin, ZZZ, and HSR builds, moderation, stream alerts, server insights, and a customizable dashboard.">
   <meta name="theme-color" content="#07152b">
   <link rel="icon" type="image/png" href="assets/squiby-keycap-transparent.png">
-  <title>Squiby Discord Bot &middot; Squiby Games</title>
+  <title>SquibyBot for Discord &middot; Squiby Games</title>
   <link rel="canonical" href="https://squibygames.com/discord-bot.html">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://squibygames.com/discord-bot.html">
-  <meta property="og:title" content="Meet Squiby | squibyBot by Squiby Games">
+  <meta property="og:title" content="Meet SquibyBot by Squiby Games">
   <meta property="og:description" content="Welcome new members, reward activity, share game builds and announce streams from one dashboard.">
   <meta property="og:image" content="https://squibygames.com/assets/squiby-social.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Meet Squiby, squibyBot by Squiby Games">
+  <meta property="og:image:alt" content="Meet SquibyBot by Squiby Games">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="bot.css?v=5">
-  <link rel="stylesheet" href="styles.css?v=bot-launch-1">
+  <link rel="stylesheet" href="styles.css?v=card-motion-2">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -222,7 +222,11 @@
         <details id="permissions"><summary>What permissions does Squiby need?</summary><p>The invite requests access to view channels, send messages, read message history, embed links, attach files, and add reactions. Grant additional permissions for the features you choose, such as Manage Roles for role menus, Manage Messages for filtering, Manage Channels for tickets, and Ban Members for bans. Place Squiby's role above any roles it needs to assign.</p></details>
         <details><summary>Who can access my dashboard?</summary><p>Only the server owner has access by default. The owner can grant or revoke full dashboard access under Settings &rarr; Dashboard access. Administrator and Manage Server permissions alone do not grant access. Only the owner can manage dashboard access and Twitch account connections.</p></details>
         <details><summary>Can I turn off individual features?</summary><p>Yes. Use each feature's settings and the Commands tab to choose what members can use. Some commands are disabled by default. Hiding a tab only changes your own layout.</p></details>
-        <details><summary>What data does Squiby store?</summary><p>Depending on the features you use, Squiby stores server settings, Discord IDs, activity counts, level progress, warnings, birthdays, and linked game profiles. See the <a href="privacy.html">Privacy Policy</a> for retention and deletion options.</p></details>
+        <details><summary>What data does SquibyBot store?</summary><p>Depending on the features you use, SquibyBot stores server settings, Discord IDs, activity counts, level progress, warnings, birthdays, and linked game profiles. See the <a href="privacy.html">Privacy Policy</a> for retention and deletion options.</p></details>
+        <details>
+          <summary>How long does Server Insights keep activity history?</summary>
+          <p>SquibyBot keeps daily counts while it’s in your server so you can compare activity year over year. Insights counts messages and reactions without saving message text. When SquibyBot detects its removal, it deletes the server’s active counts. The 90-day window applies to public connection checks. See <a href="privacy.html#data-retention">data retention and deletion</a> for details.</p>
+        </details>
         <details><summary>How do I remove Squiby?</summary><p>A server administrator can remove Squiby from the server's member list in Discord. When Discord reports the removal, Squiby starts deleting the server's active data. Adding Squiby again after a recorded removal starts with fresh settings.</p></details>
         <details><summary>Where can I get help or request a feature?</summary><p><a href="contact.html#bot-support">Contact bot support</a> for setup help, bug reports, or feature requests. If Squiby stops responding, check <a data-status-link href="https://dashboard.squibygames.com/status">bot status</a> first.</p></details>
       </div>
@@ -244,7 +248,7 @@
     </nav>
   </footer>
   <script src="status-link.js"></script>
-  <script src="bot-preview.js?v=branding-2"></script>
+  <script src="bot-preview.js?v=card-motion-2"></script>
   <script src="bot.js?v=2"></script>
 </body>
 </html>
