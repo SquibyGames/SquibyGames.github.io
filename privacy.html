@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for squiby, the Squiby Games Discord bot and web dashboard. Details on data collection, retention, third-party services, and user rights.">
+  <meta name="theme-color" content="#07152b">
+  <link rel="icon" type="image/png" href="assets/squiby-keycap-transparent.png">
+  <title>Privacy Policy · squiby Discord Bot</title>
+  <link rel="stylesheet" href="styles.css?v=legal-update-2">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./" aria-label="Squiby Games home"><span class="brand-logo" aria-hidden="true"><img src="assets/squiby-keycap-transparent.png" alt="" width="24" height="24"></span> Squiby Games</a>
+    <nav aria-label="Main navigation"><a href="./">Home</a><a href="studio.html">Studio</a><a href="discord-bot.html">Discord bot</a><a href="contact.html">Contact</a><a class="button button-small" href="https://dashboard.squibygames.com/auth/login">Log in with Discord <span aria-hidden="true">&#8594;</span></a></nav>
+  </header>
+  <main id="main" class="wrap legal-page">
+    <p class="eyebrow">Squiby Games Discord bot</p>
+    <h1>Privacy Policy</h1>
+    <article class="card legal-body" aria-labelledby="policy-heading">
+      <p class="legal-meta">Effective Date: October 28, 2026 &middot; Last Updated: December 14, 2026</p>
+      
+      <p>This Privacy Policy explains how <strong>squiby</strong> ("the Bot", "we", "us", or "our"), operated by <strong>Squiby Games</strong> (accessible via <a class="text-link" href="./">squibygames.com</a> and <a class="text-link" href="https://dashboard.squibygames.com">dashboard.squibygames.com</a>), collects, uses, stores, and protects information when you interact with our Discord application, slash commands, and web management dashboard.</p>
+      
+      <div class="legal-callout">
+        <strong>Our Commitment to Your Privacy:</strong> We strictly adhere to the <a class="text-link" href="https://discord.com/developers/docs/policies-and-agreements/developer-policy" target="_blank" rel="noopener noreferrer">Discord Developer Policy</a>. We collect only the minimum data required to deliver the Bot's features, and <strong>we never sell or rent user data to third-party advertisers, data brokers, or marketing networks.</strong>
+      </div>
+
+      <h2 id="data-collected">1. Information and Data We Collect</h2>
+      <p>squiby collects and processes only the data strictly necessary to provide its gaming stat cards, public Steam profile lookups, moderation tools, leveling progression, birthdays, and web dashboard management.</p>
+
+      <h3>A. Discord Identifiers &amp; Technical Metadata</h3>
+      <p>When the Bot operates in a Discord server ("Guild") or when members invoke commands, the Bot receives standard identifiers from Discord:</p>
+      <ul>
+        <li><strong>User IDs:</strong> Unique numeric snowflakes assigned by Discord to track leveling XP, warnings, birthdays, and linked game accounts.</li>
+        <li><strong>Server (Guild) IDs:</strong> Unique numeric snowflakes identifying Discord servers to maintain guild-specific configurations, permissions, and settings.</li>
+        <li><strong>Channel and Role IDs:</strong> Identifiers designating announcement channels, log channels, role menus, and level-up reward roles.</li>
+        <li><strong>Message IDs &amp; Timestamps:</strong> Processed ephemerally for command interactions, moderation logs, and reaction polls.</li>
+      </ul>
+
+      <h3>B. User-Provided Information</h3>
+      <p>Certain features require users to voluntarily submit data through slash commands:</p>
+      <ul>
+        <li><strong>Game Identifiers &amp; Showcase UIDs:</strong> Previously linked Marvel Rivals usernames may still be stored while stats are unavailable. Public showcase UIDs are linked via <code>/setgenshinuid</code> (Genshin Impact), <code>/setzzzuid</code> (Zenless Zone Zero), or <code>/sethsruid</code> (Honkai: Star Rail) to generate character showcase cards.</li>
+        <li><strong>Steam Profile References:</strong> Public SteamID64s, custom vanity URLs, or Steam Community profile links submitted via <code>/steam link profile:&lt;profile&gt;</code> to retrieve and display public Steam profiles, game library hours, and achievements.</li>
+        <li><strong>Birthdays:</strong> Day and month submitted via <code>/setbirthday</code> for server celebration announcements (the birth year is not requested or stored).</li>
+        <li><strong>Feedback &amp; Support Submissions:</strong> Text content submitted when opening support tickets or posting idea board suggestions via the bot or web dashboard.</li>
+      </ul>
+
+      <h3>C. Server Configuration &amp; Administrative Data</h3>
+      <p>When server owners or members they authorize customize squiby, we store:</p>
+      <ul>
+        <li><strong>Custom Message Templates:</strong> Saved text, embed styling, and template placeholders for welcome messages, level-up alerts, Twitch announcements, and moderation warnings.</li>
+        <li><strong>Moderation Preferences:</strong> Configured bad-word filter lists, honeypot channel designations, and moderation log routing channels.</li>
+        <li><strong>Creator &amp; Social Handles:</strong> Public creator usernames or channel IDs (e.g., Twitch streamer handle, YouTube channel ID, TikTok username, Twitter / X handle) configured for automated notifications.</li>
+        <li><strong>Feature &amp; Command Switches:</strong> Per-server toggles enabling or disabling specific games and subcommands (such as Steam commands, HSR showcases, or fun commands).</li>
+      </ul>
+
+      <h3>D. Aggregated Activity Insights &amp; Operational Accounting</h3>
+      <p>To provide server managers with server overview statistics and monitor API rate limits:</p>
+      <ul>
+        <li><strong>Daily Aggregated Counters:</strong> High-level numerical counts of daily messages, reactions, and active members per server stored in <code>overview.sqlite3</code>.</li>
+        <li><strong>API Rate-Limit Safeguards:</strong> Cryptographic hashes of bot API keys and rolling 24-hour request counters stored in <code>steam_usage.sqlite3</code> to ensure strict compliance with Steam Web API quotas. No personal user data is stored in these rate accounting logs.</li>
+        <li><strong>No Content Archiving:</strong> <strong>squiby does not log, store, or archive the text content of user chat messages in our analytics database.</strong></li>
+      </ul>
+
+      <h3>E. What We Do NOT Collect</h3>
+      <ul>
+        <li>We do <strong>not</strong> collect real names, physical addresses, phone numbers, or passwords.</li>
+        <li>We do <strong>not</strong> collect or store Steam account passwords, Steam Guard codes, or game login credentials. Game and Steam data queries use public APIs only.</li>
+        <li>We do <strong>not</strong> collect, process, or store credit card, banking, or billing details.</li>
+        <li>We do <strong>not</strong> record, monitor, or process voice channel audio.</li>
+        <li>We do <strong>not</strong> read, collect, or store private Direct Messages (DMs) between Discord users.</li>
+      </ul>
+
+      <h2 id="data-usage">2. How We Use Collected Data</h2>
+      <p>We use collected data solely for operating, maintaining, and improving squiby:</p>
+      <ul>
+        <li><strong>Gaming Stats &amp; Build Cards:</strong> Looking up public stats and character builds for supported games when members request them. Marvel Rivals stats are currently unavailable.</li>
+        <li><strong>Steam Profiles, Libraries &amp; Achievements:</strong> Displaying public Steam player summaries, total games owned, lifetime and recent playtime (via <code>/steam games</code>), and per-game achievements and statistics (via <code>/steam stats</code>).</li>
+        <li><strong>Community Progression:</strong> Tracking member chat activity to calculate XP, award configured level roles, celebrate member birthdays, and power interactive button role menus.</li>
+        <li><strong>Automated Moderation:</strong> Enforcing guild-configured word filters, executing instant bans in designated honeypot channels, and sending audit logs (such as member joins, role changes, and message edits/deletions) to the server's chosen log channel.</li>
+        <li><strong>Stream &amp; Creator Notifications:</strong> Checking public status on Twitch, YouTube, and TikTok to deliver live stream and upload announcements.</li>
+        <li><strong>Web Dashboard Administration:</strong> Authenticating server managers via Discord OAuth2 to manage bot configurations, custom messages, and view server insights.</li>
+        <li><strong>Service Health &amp; Diagnostics:</strong> Monitoring Discord gateway latency, bot uptime, and system diagnostics displayed on our public status page.</li>
+      </ul>
+
+      <h2 id="data-retention">3. Data Storage, Security, and Retention</h2>
+      <h3>A. Storage Architecture</h3>
+      <p>All data is maintained on secure, access-controlled virtual machine servers. Data is stored in structured configuration files (<code>config.json</code>), local SQLite databases (<code>overview.sqlite3</code> and <code>steam_usage.sqlite3</code>) operating in Write-Ahead Logging (WAL) mode for analytics and API rate safeguards, and rolling health logs (<code>status_history.json</code>).</p>
+
+      <h3>B. Retention Periods</h3>
+      <ul>
+        <li><strong>User Game UIDs &amp; Steam IDs:</strong> Stored until updated or explicitly unlinked/deleted by the user via slash commands.</li>
+        <li><strong>Saved Birthdays:</strong> Stored per server until removed by the member themselves (via <code>/removebirthday</code> with <code>member</code> left blank), removed by the server owner (via <code>/removebirthday</code>) or authorized server administrators in the web dashboard, automatically deleted if the member leaves the server, or purged upon request or server removal.</li>
+        <li><strong>Server Data After Removal:</strong> When Discord reports that the bot was removed from a server, it deletes that server's active settings, member levels, warnings, birthdays, linked game profiles, dashboard grants, saved ticket and role-menu records, activity counters, update subscriptions and server delivery records, and Twitch broadcaster credentials and reward mappings. Incomplete deletion is retried automatically, including after a restart. Re-adding the bot after a recorded removal starts with fresh settings.</li>
+        <li><strong>Offline Removals:</strong> On connection, the bot checks its stored server IDs against a complete server list from Discord. Data for servers it has left is deleted; temporary server unavailability or a failed membership lookup does not trigger deletion. A removal followed by re-adding the bot entirely while it was offline cannot be inferred from the current server list.</li>
+        <li><strong>Moderation Records:</strong> Warnings remain stored per server until cleared by server staff, reset, or deleted with the server's active data after removal. Messages already posted in Discord remain under that server's control.</li>
+        <li><strong>Deletion Scope:</strong> Automatic server cleanup affects the bot's active data stores. It does not rewrite existing backup archives or diagnostic logs, delete Discord channels/messages/roles, or delete rewards hosted on Twitch. Server owners should disable any remaining Twitch rewards in Twitch. Account-wide dashboard sessions and legacy user account links are separate from server settings and may also be associated with other servers.</li>
+        <li><strong>Activity Insights:</strong> Aggregated daily activity counts are preserved on a rolling basis (up to 90 days) to display historical server trends.</li>
+        <li><strong>Ephemeral &amp; Cached Data:</strong> Command interactions and temporary API cache records expire automatically (60 seconds for Steam profile and player summaries, 300 seconds for libraries and game stats, and Enka showcase responses based on upstream TTL).</li>
+      </ul>
+
+      <h3>C. Security Safeguards</h3>
+      <p>We implement standard operational and technical safeguards to protect your data. All network communication with Discord and external APIs is encrypted using TLS/HTTPS and secure WebSockets. Access to hosting environments and databases is strictly limited to authorized administrators via key-based authentication. Application tokens and secrets (including Discord tokens and Steam API keys) are securely maintained in isolated environment configurations and never exposed to clients.</p>
+
+      <h2 id="third-party">4. Third-Party Sharing and Disclosures</h2>
+      <h3>A. Strict No-Sale Policy</h3>
+      <p><strong>We do not sell, rent, trade, lease, or monetize your personal data to third parties, advertising networks, or data brokers under any circumstances.</strong></p>
+
+      <h3>B. Third-Party Service Providers</h3>
+      <p>To fulfill specific features requested by users and administrators, squiby queries public data endpoints and official APIs:</p>
+      <ul>
+        <li><strong>Discord API (Discord Inc.):</strong> Primary platform infrastructure for bot interactions, slash commands, gateway events, and OAuth2 authentication.</li>
+        <li><strong>Valve Corporation / Steam Web API (<code>api.steampowered.com</code>):</strong> Queries public Steam player profiles, owned games libraries, playtime records, achievements, and game statistics based on user-provided Steam IDs.</li>
+        <li><strong>Enka Network (<code>enka.network</code>):</strong> Queries public character showcases for Genshin Impact, Zenless Zone Zero, and Honkai: Star Rail based on user-provided in-game UIDs.</li>
+        <li><strong>Marvel Rivals Data APIs (<code>marvelrivalsapi.com</code>, <code>api.rivalsisland.com</code>):</strong> These services provide match stats, ranks, and hero metrics for linked accounts. The stats feature is currently unavailable.</li>
+        <li><strong>Twitch API (Twitch Interactive / Amazon):</strong> Checks stream status, game categories, and verifies Channel Points rewards.</li>
+        <li><strong>YouTube (Google LLC):</strong> Queries public YouTube Data API v3 and RSS feeds to post new video announcements.</li>
+        <li><strong>TikTok (ByteDance):</strong> Queries public oEmbed and profile endpoints for creator post alerts.</li>
+        <li><strong>Cloud Hosting Infrastructure:</strong> Cloud VM providers hosting the bot application and web dashboard.</li>
+      </ul>
+      <p>External requests are subject to the privacy practices and terms of the respective third-party providers.</p>
+
+      <h3>C. Legal Disclosures</h3>
+      <p>We will disclose stored data only if required to do so by applicable law, regulation, subpoena, or lawful court order, or when necessary to protect the security, integrity, and safety of our services, users, or the public.</p>
+
+      <h2 id="user-rights">5. User Rights and Data Deletion</h2>
+      <p>In accordance with Discord Developer Policies and international privacy regulations (such as GDPR and CCPA), you retain full rights over your data, including the right to access, rectify, or permanently delete your stored information.</p>
+
+      <h3>A. Self-Service Deletion Commands</h3>
+      <p>You can instantly delete your personal linked data directly inside Discord at any time using our built-in slash commands:</p>
+      <ul>
+        <li><code>/rivals unlink</code> &mdash; Removes your linked Marvel Rivals username. If the command is unavailable, use the manual deletion options below.</li>
+        <li><code>/steam unlink</code> &mdash; Permanently unlinks and removes your saved Steam profile reference from the server.</li>
+        <li><code>/removegenshinuid</code> &mdash; Permanently deletes your stored Genshin Impact UID.</li>
+        <li><code>/removezzzuid</code> &mdash; Permanently deletes your stored Zenless Zone Zero UID.</li>
+        <li><code>/removehsruid</code> &mdash; Permanently deletes your stored Honkai: Star Rail UID and clears cached showcase data.</li>
+        <li><code>/removebirthday</code> &mdash; Permanently deletes your own registered birthday from the server's birthday calendar (leave the optional <code>member</code> parameter blank; removing another member's birthday is restricted to the server owner).</li>
+      </ul>
+
+      <h3>B. Birthday Removal &amp; Server Administrative Resets</h3>
+      <ul>
+        <li><strong>Birthday Data Removal:</strong> Members can remove their own saved birthday at any time using <code>/removebirthday</code> (leaving <code>member</code> blank) or by leaving the server (which automatically deletes it). Passing a different <code>member</code> to <code>/removebirthday</code> is restricted to the <strong>server owner</strong>, and authorized server administrators can also remove saved birthdays through the web dashboard. Members may also request removal from their server owner or submit a manual erasure request under Section 5.C.</li>
+        <li><strong>Administrative Resets:</strong> Server administrators can clear moderation warnings, remove role menus, wipe suggestions, or disable logging channels directly through Discord commands or via the web dashboard at <a class="text-link" href="https://dashboard.squibygames.com">dashboard.squibygames.com</a>.</li>
+      </ul>
+
+      <h3>C. Manual Erasure Requests</h3>
+      <p>To request a comprehensive deletion of all records associated with your Discord User ID or Discord Server ID across our databases (including birthday records if a server owner is unavailable), submit an erasure request to:</p>
+      <ul>
+        <li><strong>Email:</strong> <a class="text-link" href="mailto:support@squibygames.com">support@squibygames.com</a></li>
+        <li><strong>Bot support:</strong> <a class="text-link" href="contact.html#bot-support">Contact Squiby support</a></li>
+      </ul>
+      <p>We verify and process all manual deletion requests within <strong>30 days</strong>.</p>
+
+      <h2 id="children">6. Children's Privacy</h2>
+      <p>squiby is intended for general audiences and strictly complies with Discord's minimum age requirements. In accordance with COPPA and global data protection laws, the Bot is not directed to children under 13 years of age (or the minimum age of digital consent in your jurisdiction, such as 16 in certain European countries). We do not knowingly collect personal information from children under these ages. If we learn that personal data of a minor has been collected without verifiable parental consent, we will promptly delete that data.</p>
+
+      <h2 id="policy-changes">7. Changes to This Privacy Policy</h2>
+      <p>We may update this Privacy Policy periodically to reflect enhancements to squiby, technological updates, or legal compliance needs. When changes are made, the "Last Updated" date at the top of this page will be revised. Continued use of squiby after updates take effect constitutes your agreement to the modified policy.</p>
+
+      <h2 id="contact">8. Contact Us</h2>
+      <p>If you have any questions, feedback, or privacy-related requests regarding squiby or this policy, please reach out to us:</p>
+      <ul>
+        <li><strong>Developer &amp; Publisher:</strong> Squiby Games</li>
+        <li><strong>Website:</strong> <a class="text-link" href="./">https://squibygames.com</a></li>
+        <li><strong>Dashboard:</strong> <a class="text-link" href="https://dashboard.squibygames.com">https://dashboard.squibygames.com</a></li>
+        <li><strong>Contact Page:</strong> <a class="text-link" href="contact.html">https://squibygames.com/contact.html</a></li>
+        <li><strong>Email:</strong> <a class="text-link" href="mailto:support@squibygames.com">support@squibygames.com</a></li>
+      </ul>
+    </article>
+    <div class="actions">
+      <a class="button button-secondary" href="discord-bot.html">Back to Discord bot</a>
+      <a class="text-link" href="terms.html">Terms of Service &rarr;</a>
+    </div>
+  </main>
+  <footer class="site-footer wrap">
+    <a href="./">Squiby Games</a>
+    <nav aria-label="Discord bot legal documents">
+      <a href="privacy.html" aria-current="page">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+  </footer>
+</body>
+</html>
