@@ -9,10 +9,12 @@ is no dependency installation or build step.
 From this repository directory, run:
 
 ```powershell
-python -m http.server 8000 --bind 127.0.0.1
+python preview.py
 ```
 
 Open `http://localhost:8000`. Stop the server with Ctrl+C.
+The preview server resolves paths like `/discord-bot` to `discord-bot.html`
+just like GitHub Pages. Keep the source filenames and omit `.html` in page links.
 
 Status links on localhost and 127.0.0.1 point to
 `http://localhost:8001/status`. To use them, start the separate bot project's
